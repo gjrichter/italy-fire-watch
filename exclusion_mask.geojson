@@ -1,9 +1,9 @@
 {
   "type": "FeatureCollection",
   "properties": {
-    "generated_at": "2026-12-23T14:09:37Z",
+    "generated_at": "2026-12-24T14:11:11Z",
     "seed_count": 14,
-    "auto_count": 40,
+    "auto_count": 39,
     "params": {
       "grid_deg": 0.01,
       "min_days": 10,
@@ -255,120 +255,6 @@
     {
       "type": "Feature",
       "properties": {
-        "name": "auto-derived 45.140,9.940",
-        "kind": "auto_persistent",
-        "origin": "auto",
-        "buffer_m": 750,
-        "days_detected": 24,
-        "first_seen": "2026-10-25",
-        "last_seen": "2026-12-14"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.94,
-          45.14
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "auto-derived 42.570,12.670",
-        "kind": "auto_persistent",
-        "origin": "auto",
-        "buffer_m": 750,
-        "days_detected": 10,
-        "first_seen": "2026-10-25",
-        "last_seen": "2026-12-15"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          12.67,
-          42.57
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "auto-derived 39.080,9.020",
-        "kind": "auto_persistent",
-        "origin": "auto",
-        "buffer_m": 750,
-        "days_detected": 30,
-        "first_seen": "2026-10-25",
-        "last_seen": "2026-12-22"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.02,
-          39.08
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "auto-derived 36.740,6.250",
-        "kind": "auto_persistent",
-        "origin": "auto",
-        "buffer_m": 750,
-        "days_detected": 22,
-        "first_seen": "2026-10-25",
-        "last_seen": "2026-12-19"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.25,
-          36.74
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "auto-derived 36.740,6.260",
-        "kind": "auto_persistent",
-        "origin": "auto",
-        "buffer_m": 750,
-        "days_detected": 23,
-        "first_seen": "2026-10-25",
-        "last_seen": "2026-12-19"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.26,
-          36.74
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "auto-derived 36.430,6.620",
-        "kind": "auto_persistent",
-        "origin": "auto",
-        "buffer_m": 750,
-        "days_detected": 41,
-        "first_seen": "2026-10-25",
-        "last_seen": "2026-12-21"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.62,
-          36.43
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "name": "auto-derived 46.070,13.630",
         "kind": "auto_persistent",
         "origin": "auto",
@@ -407,13 +293,32 @@
     {
       "type": "Feature",
       "properties": {
+        "name": "auto-derived 45.140,9.940",
+        "kind": "auto_persistent",
+        "origin": "auto",
+        "buffer_m": 750,
+        "days_detected": 23,
+        "first_seen": "2026-10-26",
+        "last_seen": "2026-12-14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.94,
+          45.14
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "name": "auto-derived 40.630,18.000",
         "kind": "auto_persistent",
         "origin": "auto",
         "buffer_m": 750,
-        "days_detected": 22,
+        "days_detected": 23,
         "first_seen": "2026-10-26",
-        "last_seen": "2026-12-22"
+        "last_seen": "2026-12-24"
       },
       "geometry": {
         "type": "Point",
@@ -449,8 +354,8 @@
         "kind": "auto_persistent",
         "origin": "auto",
         "buffer_m": 750,
-        "days_detected": 47,
-        "first_seen": "2026-10-25",
+        "days_detected": 46,
+        "first_seen": "2026-10-26",
         "last_seen": "2026-12-21"
       },
       "geometry": {
@@ -515,6 +420,25 @@
         "coordinates": [
           6.25,
           36.75
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "auto-derived 36.430,6.620",
+        "kind": "auto_persistent",
+        "origin": "auto",
+        "buffer_m": 750,
+        "days_detected": 40,
+        "first_seen": "2026-10-26",
+        "last_seen": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.62,
+          36.43
         ]
       }
     },
@@ -601,8 +525,8 @@
         "kind": "auto_persistent",
         "origin": "auto",
         "buffer_m": 750,
-        "days_detected": 31,
-        "first_seen": "2026-10-25",
+        "days_detected": 30,
+        "first_seen": "2026-10-26",
         "last_seen": "2026-12-22"
       },
       "geometry": {
@@ -610,6 +534,25 @@
         "coordinates": [
           9.94,
           45.15
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "auto-derived 36.740,6.250",
+        "kind": "auto_persistent",
+        "origin": "auto",
+        "buffer_m": 750,
+        "days_detected": 21,
+        "first_seen": "2026-10-26",
+        "last_seen": "2026-12-19"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.25,
+          36.74
         ]
       }
     },
@@ -677,9 +620,9 @@
         "kind": "auto_persistent",
         "origin": "auto",
         "buffer_m": 750,
-        "days_detected": 19,
+        "days_detected": 20,
         "first_seen": "2026-10-27",
-        "last_seen": "2026-12-21"
+        "last_seen": "2026-12-24"
       },
       "geometry": {
         "type": "Point",
@@ -696,15 +639,34 @@
         "kind": "auto_persistent",
         "origin": "auto",
         "buffer_m": 750,
-        "days_detected": 24,
+        "days_detected": 25,
         "first_seen": "2026-10-27",
-        "last_seen": "2026-12-21"
+        "last_seen": "2026-12-24"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
           15.21,
           38.79
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "auto-derived 39.080,9.020",
+        "kind": "auto_persistent",
+        "origin": "auto",
+        "buffer_m": 750,
+        "days_detected": 30,
+        "first_seen": "2026-10-27",
+        "last_seen": "2026-12-24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.02,
+          39.08
         ]
       }
     },
@@ -806,13 +768,32 @@
     {
       "type": "Feature",
       "properties": {
+        "name": "auto-derived 36.740,6.260",
+        "kind": "auto_persistent",
+        "origin": "auto",
+        "buffer_m": 750,
+        "days_detected": 22,
+        "first_seen": "2026-10-26",
+        "last_seen": "2026-12-19"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.26,
+          36.74
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "name": "auto-derived 35.780,9.890",
         "kind": "auto_persistent",
         "origin": "auto",
         "buffer_m": 750,
-        "days_detected": 13,
+        "days_detected": 14,
         "first_seen": "2026-10-27",
-        "last_seen": "2026-12-16"
+        "last_seen": "2026-12-24"
       },
       "geometry": {
         "type": "Point",
@@ -1000,9 +981,9 @@
         "kind": "auto_persistent",
         "origin": "auto",
         "buffer_m": 750,
-        "days_detected": 25,
+        "days_detected": 26,
         "first_seen": "2026-11-01",
-        "last_seen": "2026-12-22"
+        "last_seen": "2026-12-24"
       },
       "geometry": {
         "type": "Point",
