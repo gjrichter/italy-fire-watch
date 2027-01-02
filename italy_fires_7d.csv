@@ -1,9 +1,4 @@
 lat,lon,frp,confidence,satellite,source,acq_at
-47.28228,18.89509,0.46,nominal,N20,viirs_noaa20,2026-12-26 00:41:00
-43.79689,7.37374,0.48,nominal,N20,viirs_noaa20,2026-12-26 00:43:00
-41.53763,12.67587,0.76,nominal,N20,viirs_noaa20,2026-12-26 00:43:00
-36.5302,8.34578,1.16,nominal,N20,viirs_noaa20,2026-12-26 00:45:00
-43.98932,15.4613,11.59,nominal,N20,viirs_noaa20,2026-12-26 12:08:00
 42.98558,17.9356,0.8,nominal,N20,viirs_noaa20,2026-12-27 00:26:00
 39.84068,18.3718,1.97,nominal,N20,viirs_noaa20,2026-12-27 00:26:00
 39.83681,18.37108,3.32,nominal,N20,viirs_noaa20,2026-12-27 00:26:00
@@ -41,3 +36,4 @@ lat,lon,frp,confidence,satellite,source,acq_at
 36.71215,14.94931,0.35,nominal,N20,viirs_noaa20,2027-01-01 00:32:00
 36.50469,10.02467,0.79,nominal,N20,viirs_noaa20,2027-01-01 00:34:00
 40.82577,15.9296,2.27,nominal,N20,viirs_noaa20,2027-01-01 11:53:00
+38.95233,17.12724,2.6,nominal,N20,viirs_noaa20,2027-01-02 11:36:00

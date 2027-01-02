@@ -1,96 +1,11 @@
 {
   "type": "FeatureCollection",
   "properties": {
-    "generated_at": "2027-01-01T15:13:04Z",
+    "generated_at": "2027-01-02T13:56:54Z",
     "window_days": 2,
-    "excluded_count": 32
+    "excluded_count": 18
   },
   "features": [
-    {
-      "type": "Feature",
-      "properties": {
-        "source": "viirs_noaa20",
-        "satellite": "N20",
-        "acq_at": "2026-12-31 00:52:00",
-        "frp": "1.84",
-        "confidence": "nominal"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.2653,
-          38.20333
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "source": "viirs_noaa20",
-        "satellite": "N20",
-        "acq_at": "2026-12-31 00:52:00",
-        "frp": "0.77",
-        "confidence": "nominal"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.02663,
-          36.50317
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "source": "viirs_noaa20",
-        "satellite": "N20",
-        "acq_at": "2026-12-31 12:12:00",
-        "frp": "3.65",
-        "confidence": "nominal"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.88032,
-          36.87155
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "source": "viirs_noaa20",
-        "satellite": "N20",
-        "acq_at": "2026-12-31 12:14:00",
-        "frp": "7.01",
-        "confidence": "nominal"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.41116,
-          38.78489
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "source": "viirs_noaa20",
-        "satellite": "N20",
-        "acq_at": "2026-12-31 12:14:00",
-        "frp": "3.14",
-        "confidence": "nominal"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          16.3384,
-          45.65321
-        ]
-      }
-    },
     {
       "type": "Feature",
       "properties": {
@@ -190,6 +105,23 @@
         "coordinates": [
           15.9296,
           40.82577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "source": "viirs_noaa20",
+        "satellite": "N20",
+        "acq_at": "2027-01-02 11:36:00",
+        "frp": "2.6",
+        "confidence": "nominal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.12724,
+          38.95233
         ]
       }
     }
